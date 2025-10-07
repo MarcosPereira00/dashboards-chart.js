@@ -1,0 +1,18 @@
+body{
+    font-family: Arial, sans-serif;
+    width: 45%;
+    margin: auto;
+    padding: 200px 0 0 0;
+
+}
+canvas{
+    margin:10px  0  10px  0 ;
+    border: 1px solid black;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+   
+
+}
